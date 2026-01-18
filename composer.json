@@ -1,4 +1,5 @@
 {
+    
     "$schema": "https://getcomposer.org/schema.json",
     "name": "laravel/laravel",
     "type": "project",
@@ -31,6 +32,12 @@
             "Tests\\": "tests/"
         }
     },
+    "vercel": [
+"npm run build",
+"mkdir -p /vercel/output/static",
+"cp -r public/build /vercel/output/static/",
+"php artisan migrate --force"
+],
     "scripts": {
         "setup": [
             "composer install",

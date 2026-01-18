@@ -10,7 +10,7 @@
                 background-position: center;">
     <div class="hero-content">
         <h1 class="hero-title">L'Art du <span>Détail</span></h1>
-        <p class="hero-subtitle">Collection Automne-Hiver 2024</p>
+        <p class="hero-subtitle">Collection Automne-Hiver 2026</p>
         <a href="{{ route('collection') }}" class="hero-button">Découvrir</a>
     </div>
 </section>

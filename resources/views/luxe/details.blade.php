@@ -2,6 +2,10 @@
 
 @section('title', 'Détails - ' . $produit->nom)
 
+@section('scripts')
+<script src="{{ asset('js/product-options.js') }}"></script>
+@endsection
+
 @section('content')
 <div class="product-details-page">
     <nav class="breadcrumb">
